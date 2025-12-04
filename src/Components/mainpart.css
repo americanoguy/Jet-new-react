@@ -1,0 +1,442 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+body{
+  background-color: white;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 80px;
+  gap: 60px;
+  background: linear-gradient(#e8f3ff, white);
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.tag {
+  padding: 12px 22px;
+  background: white;
+  border-radius: 30px;
+  border: none;
+  color: #0066ff;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 45px;
+  margin-top: 20px;
+  font-weight: 700;
+  color: #000;
+}
+
+h1 span {
+  color: #1a73e8;
+}
+
+.hero-left p {
+  color: #555;
+  line-height: 1.5;
+  margin: 15px 0;
+  width: 90%;
+}
+
+.course-btn {
+  margin-top: 20px;
+  padding: 16px 28px;
+  background: #1a73e8;
+  border-radius: 35px;
+  color: white;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+}
+.course-btn:hover {
+  background: #1669c1;
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+
+.hero-right img {
+  
+  background: #7dabdd;
+  border-radius: 40% 10% 40% 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-right img:hover{
+  transform: scale(1.1);
+  transition: all 0.5s;
+}
+
+.hero-right img {
+  width: 85%;
+}
+.secondpart{
+  color: black;
+  text-align: center;
+}
+.secondpart h2{
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 15px;;
+}
+.secondpart p{
+  width: 810px;
+  font-size: 20px;
+  display: inline-block;
+  justify-content: center;
+}
+
+
+.secondpart {
+  color: black;
+  text-align: center;
+  padding: 50px 0; 
+}
+
+
+.courses {
+  max-width: 1200px; 
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 30px;
+  justify-content: center;
+}
+
+
+.card h3 {
+    font-size: 20px; 
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.card p {
+    width: auto;
+    display: block; 
+    font-size: 16px;
+    margin: 5px 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 280px; 
+  text-align: center;
+  position: relative;
+  overflow: hidden; 
+  padding-bottom: 70px; 
+  box-shadow: 0 0 60px gray;
+}
+
+.frontend {
+  position: relative;
+  background-color: rgb(249, 251, 121); 
+  border: 2px solid rgb(247, 242, 100);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.frontend img{
+  width: 150px;
+  position: absolute;
+  top: 210px;
+  right: 2px;
+}
+
+.frontend h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.frontend p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+
+.frontend:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.fullstack {
+  position: relative;
+  background-color: rgb(241, 191, 245); 
+  border: 2px solid rgb(239, 173, 245);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.fullstack img{
+  width: 150px;
+  position: absolute;
+  top: 190px;
+  right: 2px;
+}
+
+.fullstack h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.fullstack p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.fullstack:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+
+.pythonback{
+   position: relative;
+  background-color: rgb(165, 225, 166); 
+  border: 2px solid rgb(188, 240, 189);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.pythonback img{
+  width: 140px;
+  position: absolute;
+  top: 200px;
+  right: -2px;
+}
+
+.pythonback h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.pythonback p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.pythonback:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.javaback{
+   position: relative;
+  background-color: rgb(240, 170, 170); 
+  border: 2px solid  rgb(247, 176, 176);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.javaback img{
+  width: 140px;
+  position: absolute;
+  top: 200px;
+  right: -3px;
+}
+
+.javaback h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.javaback p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.javaback:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.helpdesk{
+   position: relative;
+  background-color: rgb(160, 222, 238); 
+  border:2px solid rgb(140, 193, 242);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.helpdesk img{
+  width: 140px;
+  position: absolute;
+  top: 150px;
+  right: -8px;
+}
+
+.helpdesk h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.helpdesk p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.helpdesk:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.cybersecurity{
+   position: relative;
+  background-color: rgb(208, 124, 124); 
+  border:2px solid rgb(223, 145, 145);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.cybersecurity img{
+  width: 140px;
+  position: absolute;
+  top: 160px;
+  right: -6px;
+}
+
+.cybersecurity h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.cybersecurity p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.cybersecurity:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.office{
+   position: relative;
+  background-color: rgb(255, 218, 185); 
+  border:2px solid rgb(255, 229, 180);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.office img{
+  width: 140px;
+  position: absolute;
+  top: 160px;
+  right: -6px;
+}
+
+.office h3 {
+      font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.office p {
+      text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.office:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.compskills{
+   position: relative;
+  background-color: rgb(186, 238, 208); 
+  border:2px solid rgb(201, 248, 221);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.compskills img{
+  width: 120px;
+  position: absolute;
+  top: 160px;
+  right: -1px;
+}
+
+.compskills h3 {
+    font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.compskills p {
+    text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.compskills:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
+.english{
+   position: relative;
+  background-color: rgb(167, 255, 240); 
+  border:2px solid rgb(226, 242, 243);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px 20px 10px 20px; 
+  font-size: 16px;
+  line-height: 1.4;
+}
+.english img{
+  width: 120px;
+  position: absolute;
+  top: 160px;
+  right: -1px;
+}
+
+.english h3 {
+    font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+.english p {
+    text-align: left;
+    margin: 5px 0;
+    color: #444;
+}
+.english:hover{
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}

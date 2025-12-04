@@ -1,0 +1,80 @@
+.navbar {
+  padding: 25px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  width: 150px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  list-style: none;
+}
+.nav-links a:hover{
+  transition: all 0.3s ease;
+  font-size: 18px;
+  color: #1a73e8;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2b2b2b;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+select {
+    padding: 10px 30px 10px 15px; 
+    text-align: left; 
+    border-radius: 25px;
+    border: 1px solid #c0c0c0; 
+    background: white;
+    color: #1a0dab; 
+    font-weight: bold; 
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+select:hover {
+    border-color: #1a0dab; 
+}
+
+select:focus {
+    outline: none; 
+    box-shadow: 0 0 0 3px rgba(26, 13, 171, 0.3); 
+}
+option {
+    color: #444; 
+    padding: 20px;
+    background-color: white;
+    border: none;
+    text-align: left;
+}
+
+
+.call-btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  border: none;
+  background: #1a73e8;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+.call-btn:hover {
+  background: #1669c1;
+  transition: all 0.3s ease;
+  transform: scale(1.1);
+}
